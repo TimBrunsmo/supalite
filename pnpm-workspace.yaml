@@ -1,2 +1,7 @@
 packages:
   - 'packages/*'
+
+# Install scripts that run. pnpm 8 ran every install script; in this tree only
+# esbuild has one (the list pnpm 11 reports on install).
+allowBuilds:
+  esbuild: true
